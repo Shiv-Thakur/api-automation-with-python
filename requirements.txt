@@ -1,0 +1,10 @@
+pytest
+pytest-bdd
+requests
+allure-pytest
+xmltodict
+jsonschema
+xmlschema
+bs4
+lxml
+PyPDF2
